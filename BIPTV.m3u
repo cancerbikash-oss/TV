@@ -2,6 +2,39 @@
 #EXTINF:-1 group-title="TH" tvg-id="hbo.th" tvg-logo="https://58-64-52-73-rewriter.ais-vidnt.com/ais/play/origin/LIVE//channelicon/R_0148.png",dgo 
 https://ottlive.dishhome.com.np/protected/1VnAkZ4Bnu3lGwDQghBl/dash/manifest.mpd
 https://raw.githubusercontent.com/djdoolky76/Mediaquest-EPG/main/cignal_epg.xml.gz
+
+#EXTINF:-1 tvg-id="astro365" group-title="Indian" tvg-logo="http://linear-poster.astro.com.my/prod/logo/ColorsHindi2025.png" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_indian-favourites.png",116 Colors Hindi HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad3cb242cde3b687e2398cd21eb9bd10:6ed9b4976a854a289ce62cac957a55d5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://usatv.dpdns.org/air_cors_116_colors_hindi_hd_445ef21f/usatv/manifest.mpd
+
+#EXTINF:-1 tvg-id="astro490" group-title="Indian" tvg-logo="http://linear-poster.astro.com.my/prod/logo/ZeeCinema_2025.png",117 Z Cinema HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=db96483900762e233aa7830457a0d310:20f392e5a1021be68fc32bcdb9ec3ad4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://usatv.dpdns.org/air_cors_117_z_cinema_hd_910bb637/usatv/manifest.mpd
+
+#EXTINF:-1 tvg-id="astro131" group-title="Variety" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_variety.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AXN_v1.png",701 AXN HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c24a7811d9ab46b48b746a0e7e269210:c321afe1689b07d5b7e55bd025c483ce
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://usatv.dpdns.org/air_cors_701_axn_hd_663a2fba/usatv/manifest.mpd
+
+#EXTINF:-1 tvg-id="astro524" group-title="Variety" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HITSNOW.png",702 HITS NOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4307def6a29bec082f8c93f1f98e5910:a4d49bda8cd29ba2888c732b4e7d9d63
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://usatv.dpdns.org/air_cors_702_hits_now_2720bfe9/usatv/manifest.mpd
+#EXTINF:-1 tvg-id="astro179" group-title="Variety" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Hits_v1.png",706 HITS HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1fe92685a75844dc54c9dac124802510:36cb2063bf5338d18d31657371b15817
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://usatv.dpdns.org/air_cors_706_hits_hd_2a76c0b6/usatv/manifest.mpd
+#EXTINF:-1 tvg-id="astro391" group-title="Movies" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Logo_10000499.png" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_movies.png",401 HITS MOVIES HD
+https://usatv.dpdns.org/air_cors_401_hits_movies_hd_99ebcd31/usatv/manifest.mpd
+
+
 #EXTINF:-1 tvg-id="Studio_Universal" tvg-name="Studio Universal" tvg-logo="https://qp-pldtcms-image-resizer-cloud-prod.akamaized.net/image/B3F8E1A6-2C75-49D0-A4B9-8E613F7C529D/0-1x1.png?width=800" tvg-chno="1" group-title="Cignal",Studio Universal
 https://usatv.dpdns.org/studio-universal/air.m3u8
 #EXTINF:-1 tvg-id="cg_animax_sd_new" tvg-name="Animax" tvg-logo="https://qp-pldtcms-image-resizer-cloud-prod.akamaized.net/image/E55ABB06-C9E1-11EC-9D64-0242AC120002/0-1x1.png?width=800" tvg-chno="13" group-title="Cignal",Animax
@@ -9,31 +42,19 @@ https://usatv.dpdns.org/animax/air.m3u8
 
 #EXTINF:-1 tvg-id="cg_axn_sd" tvg-name="AXN" tvg-logo="https://qp-pldtcms-image-resizer-cloud-prod.akamaized.net/image/E55AC36C-C9E1-11EC-9D64-0242AC120002/0-1x1.png?width=800" tvg-chno="14" group-title="Cignal",AXN
 https://usatv.dpdns.org/axn/air.m3u8
-#EXTINF:-1 tvg-id="astro131" group-title="Variety" group-logo="https://dj7fdt04hl8tv.cloudfront.net/acm/media/contenthub/shop/icon_variety.png" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AXN_v1.png",701 AXN HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c24a7811d9ab46b48b746a0e7e269210:c321afe1689b07d5b7e55bd025c483ce
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://usatv.dpdns.org/air_cors_701_axn_hd_663a2fba/usatv/manifest.mpd
 
 #EXTINF:-1 tvg-id="cg_dreamworks_hd1" tvg-name="DreamWorks HD" tvg-logo="https://qp-pldtcms-image-resizer-cloud-prod.akamaized.net/image/E55A5698-C9E1-11EC-9D64-0242AC120002/0-1x1.png?width=800" tvg-chno="17" group-title="Cignal",DreamWorks HD
 https://usatv.dpdns.org/dreamworks-hd/air.m3u8
 
 #EXTINF:-1 tvg-id="cg_dreamworktag" tvg-name="DreamWorks" tvg-logo="https://qp-pldtcms-image-resizer-cloud-prod.akamaized.net/image/40E328E7-FE69-4287-86EA-FA942A7EA302/0-1x1.png?width=800" tvg-chno="18" group-title="Cignal",DreamWorks
 https://usatv.dpdns.org/dreamworks/air.m3u8
+
 #EXTINF:-1 tvg-id="cg_hitsnow" tvg-name="Hits Now" tvg-logo="https://qp-pldtcms-image-resizer-cloud-prod.akamaized.net/image/68C2D95A-A2A4-4C2B-93BE-41893C61210C/0-1x1.png?width=800" tvg-chno="20" group-title="Cignal",Hits Now
 https://usatv.dpdns.org/hits-now/air.m3u8
-#EXTINF:-1 tvg-id="astro524" group-title="Variety" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HITSNOW.png",702 HITS NOW
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4307def6a29bec082f8c93f1f98e5910:a4d49bda8cd29ba2888c732b4e7d9d63
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://usatv.dpdns.org/air_cors_702_hits_now_2720bfe9/usatv/manifest.mpd
+
 #EXTINF:-1 tvg-id="hits_hd1" tvg-name="Hits HD" tvg-logo="https://qp-pldtcms-image-resizer-cloud-prod.akamaized.net/image/E55A8BB8-C9E1-11EC-9D64-0242AC120002/0-1x1.png?width=800" tvg-chno="57" group-title="Cignal",Hits HD
 https://usatv.dpdns.org/hits-hd/air.m3u8
-#EXTINF:-1 tvg-id="astro179" group-title="Variety" tvg-logo="http://linear-poster.astro.com.my/prod/logo/Hits_v1.png",706 HITS HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1fe92685a75844dc54c9dac124802510:36cb2063bf5338d18d31657371b15817
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
-https://usatv.dpdns.org/air_cors_706_hits_hd_2a76c0b6/usatv/manifest.mpd
+
 #EXTINF:-1 tvg-id="hits_movies" tvg-name="Hits Movies" tvg-logo="https://qp-pldtcms-image-resizer-cloud-prod.akamaized.net/image/E55ACF06-C9E1-11EC-9D64-0242AC120002/0-1x1.png?width=800" tvg-chno="87" group-title="Cignal",Hits Movies
 https://usatv.dpdns.org/hits-movies/air.m3u8
 

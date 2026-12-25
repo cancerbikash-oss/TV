@@ -154,6 +154,66 @@ http://maxotts.maxdigitaltv.com/x-media/C772/master.m3u8
 #EXTINF:-1 tvg-chno="93" tvg-id="303036" tvg-name="LIFE OK HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_63_1729079415_thumb.png" group-title="Nepali Channels",LIFE OK HD
 http://maxotts.maxdigitaltv.com/x-media/C163/master.m3u8
 #EXTINF:-1 tvg-chno="95" tvg-id="303037" tvg-name="BODHI TV HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_64_1729079449_thumb.png" group-title="Nepali Channels
+
+#-id="23027" tvg-name="GOLDEN EYE HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_8_1729063469_thumb.png" group-title="Nepali Channels",GOLDEN EYE HD
+http://maxotts.maxdigitaltv.com/x-media/C181/master.m3u8
+#EXTINF:-1 tvg-chno="10" tvg-id="17573" tvg-name="J MUSIC HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel-logo-C180-1750072339.png" group-title="Nepali Channels",J MUSIC HD
+http://maxotts.maxdigitaltv.com/x-media/C180/master.m3u8
+#EXTINF:-1 tvg-chno="14" tvg-id="303042" tvg-name="SAMATA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_10_1729063798_thumb.png" group-title="Nepali Channels",SAMATA TV
+http://maxotts.maxdigitaltv.com/x-media/C208/master.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-id="303068" tvg-name="CITY ONE" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_11_1729063612_thumb.png" group-title="Nepali Channels",CITY ONE
+http://maxotts.maxdigitaltv.com/x-media/C209/master.m3u8
+#EXTINF:-1 tvg-chno="17" tvg-id="20056" tvg-name="PUBLIC TV 4K" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_12_1729063856_thumb.png" group-title="Nepali Channels",PUBLIC TV 4K
+http://maxotts.maxdigitaltv.com/x-media/C210/master.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-id="12002" tvg-name="KANTIPUR MAX HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_13_1744889974_thumb.png" group-title="Nepali Channels",KANTIPUR MAX HD
+http://maxotts.maxdigitaltv.com/x-media/C183/master.m3u8
+#EXTINF:-1 tvg-chno="19" tvg-id="85959" tvg-name="TEAM TV HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel-logo-C196-1757929700.png" group-title="Nepali Channels",TEAM TV HD
+http://maxotts.maxdigitaltv.com/x-media/C196/master.m3u8
+#EXTINF:-1 tvg-chno="20" tvg-id="12086" tvg-name="NTV PLUS HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_15_1729064272_thumb.png" group-title="Nepali Channels",NTV PLUS HD
+http://maxotts.maxdigitaltv.com/x-media/C2/master.m3u8
+#EXTINF:-1 tvg-chno="21" tvg-id="4545454" tvg-name="NTV HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_16_1729064651_thumb.png" group-title="Nepali Channels",NTV HD
+http://maxotts.maxdigitaltv.com/x-media/C1/master.m3u8
+#EXTINF:-1 tvg-chno="22" tvg-id="11009" tvg-name="MAKALU TELEVISION HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_17_1729064812_thumb.png" group-title="Nepali Channels",MAKALU TELEVISION HD
+http://maxotts.maxdigitaltv.com/x-media/C171/master.m3u8
+#EXTINF:-1 tvg-chno="23" tvg-id="93" tvg-name="KANTIPUR TV HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_18_1729064983_thumb.png" group-title="Nepali Channels",KANTIPUR TV HD
+http://maxotts.maxdigitaltv.com/x-media/C11/master.m3u8
+#EXTINF:-1 tvg-chno="24" tvg-id="83" tvg-name="AP1 HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_19_1729065018_thumb.png" group-title="Nepali Channels",AP1 HD
+http://maxotts.maxdigitaltv.com/x-media/C22/master.m3u8
+#EXTINF:-1 tvg-chno="25" tvg-id="17564" tvg-name="HIMALAYAN TV HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_20_1729065126_thumb.png" group-title="Nepali Channels",HIMALAYAN TV HD
+http://maxotts.maxdigitaltv.com/x-media/C8/master.m3u8
+#EXTINF:-1 tvg-chno="26" tvg-id="20142" tvg-name="NEWS 24 NEPAL" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_21_1729065168_thumb.png" group-title="Nepali Channels",NEWS 24 NEPAL
+http://maxotts.maxdigitaltv.com/x-media/C9/master.m3u8
+#EXTINF:-1 tvg-chno="27" tvg-id="94" tvg-name="AVENUES TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_22_1729065238_thumb.png" group-title="Nepali Channels",AVENUES TV
+http://maxotts.maxdigitaltv.com/x-media/C10/master.m3u8
+#EXTINF/C166/master.m3u8
+#EXTINF:-1 tvg-chno="74" tvg-id="20053" tvg-name="SKY HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_55_1729078351_thumb.png" group-title="Nepali Channels",SKY HD
+http://maxotts.maxdigitaltv.com/x-media/C156/master.m3u8
+#EXTINF:-1 tvg-chno="75" tvg-id="23221" tvg-name="7 STAR TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_221_1744705548_thumb.png" group-title="Nepali Channels",7 STAR TV
+http://maxotts.maxdigitaltv.com/x-media/C667/master.m3u8
+#EXTINF:-1 tvg-chno="76" tvg-id="3332" tvg-name="NEPAL NETWORK 4K" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_222_1744706005_thumb.png" group-title="Nepali Channels",NEPAL NETWORK 4K
+http://maxotts.maxdigitaltv.com/x-media/C668/master.m3u8
+#EXTINF:-1 tvg-chno="77" tvg-id="17560" tvg-name="INDIGENOUS HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_56_1729078392_thumb.png" group-title="Nepali Channels",INDIGENOUS HD
+http://maxotts.maxdigitaltv.com/x-media/C159/master.m3u8
+#EXTINF:-1 tvg-chno="78" tvg-id="34342" tvg-name="SATYA TATHYA" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_223_1744706424_thumb.png" group-title="Nepali Channels",SATYA TATHYA
+http://maxotts.maxdigitaltv.com/x-media/C669/master.m3u8
+#EXTINF:-1 tvg-chno="79" tvg-id="232323" tvg-name="NEPA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_224_1744707844_thumb.png" group-title="Nepali Channels",NEPA TV
+http://maxotts.maxdigitaltv.com/x-media/C670/master.m3u8
+#EXTINF:-1 tvg-chno="80" tvg-id="20590" tvg-name="RAPTI DARPAN HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_57_1729078425_thumb.png" group-title="Nepali Channels",RAPTI DARPAN HD
+http://maxotts.maxdigitaltv.com/x-media/C179/master.m3u8
+#EXTINF:-1 tvg-chno="81" tvg-id="3323" tvg-name="LUMBINI TV" tvg-logo="None" group-title="Nepali Channels",LUMBINI TV
+http://maxotts.maxdigitaltv.com/x-media/C671/master.m3u8
+#EXTINF:-1 tvg-chno="82" tvg-id="43433" tvg-name="BAGMATI HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_58_1729078467_thumb.png" group-title="Nepali Channels",BAGMATI HD
+http://maxotts.maxdigitaltv.com/x-media/C167/master.m3u8
+#EXTINF:-1 tvg-chno="83" tvg-id="160" tvg-name="B TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_59_1729078859_thumb.png" group-title="Nepali Channels",B TV
+http://maxotts.maxdigitaltv.com/x-media/C169/master.m3u8
+#EXTINF:-1 tvg-chno="84" tvg-id="147" tvg-name="NATIONAL GOLD HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_60_1729078909_thumb.png" group-title="Nepali Channels",NATIONAL GOLD HD
+http://maxotts.maxdigitaltv.com/x-media/C170/master.m3u8
+#EXTINF:-1 tvg-chno="85" tvg-id="20020" tvg-name="GLOBAL TELEVISION HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_61_1729079096_thumb.png" group-title="Nepali Channels",GLOBAL TELEVISION HD
+http://maxotts.maxdigitaltv.com/x-media/C147/master.m3u8
+#EXTINF:-1 tvg-chno="86" tvg-id="180" tvg-name="SAROKAR TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_62_1729079371_thumb.png" group-title="Nepali Channels",SAROKAR TV
+http://maxotts.maxdigitaltv.com/x-media/C130/master.m3u8
+#EXTINF:-1 tvg-chno="87" tvg-id="232322" tvg-name="TILOTTAMA TV" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_226_1744707203_thumb.png" group-title="Nepali Channels",TILOTTAMA T037" tvg-name="BODHI TV HD" tvg-logo="http://ottcasomsapi.maxdigitaltv.com/uploads/channels/channel_64_1729079449_thumb.png" group-title="Nepali Channels
+
 #EXTINF:-1 group-title="TH" tvg-id="hbo.th" tvg-logo="https://58-64-52-73-rewriter.ais-vidnt.com/ais/play/origin/LIVE//channelicon/R_0148.png",dgo 
 https://ottlive.dishhome.com.np/protected/1VnAkZ4Bnu3lGwDQghBl/dash/manifest.mpd
 https://raw.githubusercontent.com/djdoolky76/Mediaquest-EPG/main/cignal_epg.xml.gz
